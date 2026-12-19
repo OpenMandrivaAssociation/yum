@@ -7,7 +7,7 @@ Summary:		RPM installer/updater
 License:		GPLv3+
 Group:			System/Configuration/Packaging
 Source0:		http://linux.duke.edu/projects/yum/download/%{major}/%{name}-%{version}.tar.gz
-URL:			https://www.linux.duke.edu/projects/yum
+URL:			http://yum.baseurl.org/
 Requires:		python-rpm
 Requires:		python-libxml2
 Requires:		python-urlgrabber
